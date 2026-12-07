@@ -6,8 +6,7 @@ Atividade prática da disciplina de **Inteligência Artificial (Unidade III, Aul
 
 ```
 .
-├── IA_U3_Aula7_Pratica_Perceptron.ipynb   # notebook resolvido, já executado
-├── img/                                   # gráficos gerados pelo notebook
+├── IA_U3_Aula7_Pratica_Perceptron.ipynb   # notebook resolvido, já executado          
 └── README.md
 ```
 
