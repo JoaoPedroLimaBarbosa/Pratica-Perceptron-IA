@@ -1,3 +1,4 @@
+<img width="498" height="483" alt="fig1" src="https://github.com/user-attachments/assets/7afa3943-6fb3-4924-954c-0ba839f369b6" />
 # Meu primeiro perceptron
 
 Atividade prática da disciplina de **Inteligência Artificial (Unidade III, Aula 7)**. A ideia era entender como um neurônio artificial aprende sozinho os próprios pesos, primeiro implementando o perceptron do zero com NumPy e depois usando o `Perceptron` do scikit-learn em um problema real (diagnóstico de câncer de mama).
@@ -57,8 +58,8 @@ Bateu com a tabela dos slides linha por linha, e as células de verificação do
 Fronteiras aprendidas:
 
 <p>
-  <img src="img/fig1.png" width="300" alt="Fronteira do AND">
-  <img src="img/fig2.png" width="300" alt="Fronteira do OR">
+<img width="498" height="483" alt="fig1" src="https://github.com/user-attachments/assets/8aedecbb-0aed-42e1-9f89-aa3ff4768229" />
+<img width="498" height="483" alt="fig2" src="https://github.com/user-attachments/assets/6ef556b7-c703-4a1a-8d58-396e99ca4a15" />
 </p>
 
 Pontos que valem anotar:
@@ -79,8 +80,8 @@ Separação 75% treino / 25% teste com `stratify=y` e `random_state=42` (426 tre
 | `StandardScaler` + Perceptron | 0,965 | 4 | 1 | 0,92 |
 
 <p>
-  <img src="img/fig3.png" width="320" alt="Matriz de confusão sem padronização">
-  <img src="img/fig4.png" width="320" alt="Matriz de confusão com padronização">
+  <img width="600" height="509" alt="fig3" src="https://github.com/user-attachments/assets/33e783a4-1c41-4b5b-9911-b04f9adc6c31" />
+  <img width="600" height="509" alt="fig4" src="https://github.com/user-attachments/assets/f82eb923-d26d-4e21-bb0d-8980cb121235" />
 </p>
 
 **Qual erro é pior?** O falso negativo: dizer que o tumor é benigno quando é maligno deixa a paciente sem tratamento. Por isso a métrica que guia a escolha é o **recall da classe maligno**, não a acurácia.
